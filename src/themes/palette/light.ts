@@ -1,15 +1,24 @@
-const light = {
+export const lightPalette = {
+  mode: 'light',
   primary: {
-    main: '#e03226',
+    main: '#BD1415',
+    dark: '#900F10',
+    light: '#E53935',
+    contrastText: '#FFFFFF',
   },
-  background: {
-    default: '#ffffff',
-    paper: '#f6f6f6',
+  secondary: {
+    main: '#000000',
+    light: '#333333',
+    contrastText: '#FFFFFF',
   },
   text: {
     primary: '#333333',
-    secondary: '#555555',
+    secondary: '#505050',
+    disabled: '#9E9E9E',
   },
+  background: {
+    default: '#F5F5F5',
+    paper: '#FFFFFF',
+  },
+  divider: '#E0E0E0',
 };
-
-export default light;
