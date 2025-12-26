@@ -6,7 +6,7 @@ export const fetchAmcData = async (
 ): Promise<AmcListResponse> => {
   const response = await fetch('/api-sec/FundDailyInfo/amc', {
     headers: {
-      'Ocp-Apim-Subscription-Key': '09c733f5683b49719d57096f8c30eb64',
+      'Ocp-Apim-Subscription-Key': import.meta.env.VITE_SEC_API_KEY,
     },
   });
 
