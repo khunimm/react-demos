@@ -80,7 +80,7 @@ export const Dashboard = () => {
     <div
       style={{
         backgroundColor: theme.palette.background.default,
-        minHeight: '100vh',
+        // minHeight: '100vh',
       }}
     >
       <div
